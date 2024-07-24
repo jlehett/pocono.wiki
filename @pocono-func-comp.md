@@ -10,6 +10,18 @@ npm install @pocono/func-comp
 
 ## Components
 
-- [[Cond]]
-- [[If]]
-- [[Switch]]
+### [[Cond]]
+
+A component that allows for if-else branching logic using the subcomponents it provides as children.
+
+---
+
+### [[If]]
+
+A component that renders its children if its `expr` prop is truthy.
+
+---
+
+### [[Switch]]
+
+A component that allows for switch-case branching logic using the subcomponents it provides as children.
