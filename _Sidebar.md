@@ -1,3 +1,3 @@
 # Packages
 
-- [@pocono/func-comp](www.google.com)
+- [[@pocono/func-comp]]
