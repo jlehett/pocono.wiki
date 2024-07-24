@@ -5,3 +5,5 @@ A simple package providing React components that act as utilities for branching 
 ## Components
 
 - [[Cond]]
+- [[If]]
+- [[Switch]]
