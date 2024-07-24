@@ -41,7 +41,7 @@ function Example() {
 
 ## Subcomponents
 
-### Switch.Case
+### `Switch.Case`
 
 Renders its children if its `value` prop matches the `Switch` component's `expr` prop or if another matching `Switch.Case` precedes it and no `break` prop has been set to `true` on any `Switch.Case` subcomponent between the matching `Switch.Case` and this one (matches switch-case behavior in JavaScript).
 
@@ -53,7 +53,7 @@ Renders its children if its `value` prop matches the `Switch` component's `expr`
 
 ---
 
-### Switch.Default
+### `Switch.Default`
 
 Renders its children if no `Switch.Case` subcomponent matched or if no `Switch.Case` subcomponent after or including the first matching `Switch.Case` subcomponent has a `break` prop set to `true` (matches switch-case behavior in JavaScript).
 
