@@ -2,7 +2,7 @@
 
 A component that renders its children if its `expr` prop is truthy.
 
-Shorthand for using a [[Cond]] component with a single `Cond.If` subcomponent as its only child.
+Shorter syntax than using a [[Cond]] component with a single `Cond.If` subcomponent as its only child.
 
 ## Props
 
