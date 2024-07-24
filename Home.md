@@ -4,4 +4,4 @@ Packages for web developers with an emphasis on providing clean code, clear docu
 
 ## Packages
 
-- [@pocono/func-comp](@pocono/func-comp)
+- [[@pocono/func-comp]]
