@@ -39,7 +39,7 @@ function Example() {
 
 ## Subcomponents
 
-### Cond.If
+### `Cond.If`
 
 Renders its children if its `expr` prop is truthy.
 
@@ -50,7 +50,7 @@ Renders its children if its `expr` prop is truthy.
 
 ---
 
-### Cond.ElseIf
+### `Cond.ElseIf`
 
 Renders its children if its `expr` prop is truthy and no preceding `Cond.If` or `Cond.ElseIf` has rendered its children.
 
@@ -61,7 +61,7 @@ Renders its children if its `expr` prop is truthy and no preceding `Cond.If` or 
 
 ---
 
-### Cond.Else
+### `Cond.Else`
 
 Renders its children if no preceding `Cond.If` or `Cond.ElseIf` has rendered its children.
 
