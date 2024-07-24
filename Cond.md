@@ -48,6 +48,8 @@ Renders its children if its `expr` prop is truthy.
 | `expr` | `any` | Yes | - | The expression to evaluate for truthiness. |
 | `children` | `ReactNode` | No | - | The React children to render if `expr` is truthy. |
 
+---
+
 ### Cond.ElseIf
 
 Renders its children if its `expr` prop is truthy and no preceding `Cond.If` or `Cond.ElseIf` has rendered its children.
@@ -56,6 +58,8 @@ Renders its children if its `expr` prop is truthy and no preceding `Cond.If` or 
 | --- | --- | --- | --- | --- |
 | `expr` | `any` | Yes | - | The expression to evaluate for truthiness. |
 | `children` | `ReactNode` | No | - | The React children to render if conditions are met. |
+
+---
 
 ### Cond.Else
 
