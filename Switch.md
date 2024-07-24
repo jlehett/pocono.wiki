@@ -31,12 +31,13 @@ function Example() {
     );
 }
 ```
+> [!IMPORTANT]
+> **Rules:**
+> 1. Direct children must be `Switch.Case` or `Switch.Default` subcomponents.
+> 2. All `Switch.Case` subcomponents must precede the optional `Switch.Default` subcomponent.
+> 3. Optionally, a single `Switch.Default` subcomponent can be the last child.
 
-## Rules
 
-1. Direct children must be `Switch.Case` or `Switch.Default` subcomponents.
-2. All `Switch.Case` subcomponents must precede the optional `Switch.Default` subcomponent.
-3. Optionally, a single `Switch.Default` subcomponent can be the last child.
 
 ## Subcomponents
 
@@ -49,6 +50,8 @@ Renders its children if its `value` prop matches the `Switch` component's `expr`
 | `value` | `any` | Yes | - | The value to compare against the `Switch` component's `expr` prop. |
 | `break` | `boolean` | No | `false` | Whether to stop rendering subsequent `Switch.Case` subcomponents if this component's children are rendered. |
 | `children` | `ReactNode` | No | - | The React children to render if conditions are met. |
+
+---
 
 ### Switch.Default
 
