@@ -18,13 +18,16 @@ function Example() {
     return (
         <Switch expr={username}>
             <Switch.Case value='John' break>
+                {/* Rendered if username is 'John' */}
                 John
             </Switch.Case>
             <Switch.Case value='Jacob' />
             <Switch.Case value='jacob' break>
+                {/* Rendered if username is 'jacob' or 'Jacob' */}
                 Jacob
             </Switch.Case>
             <Switch.Default>
+                {/* Rendered if username is not 'John', 'Jacob', nor 'jacob' */}
                 Other name
             </Switch.Default>
         </Switch>
